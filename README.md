@@ -9,7 +9,7 @@ A concept website for a flower shop. You scroll, and the page tells a story:
 
 **Live site:** https://bhumikacreatesai.github.io/flower-shop/
 
-![Website preview](demo/preview.gif)
+https://github.com/user-attachments/assets/e68528f8-dca4-482d-bacb-d033ca7172b6
 
 | Shop front | Bouquet spotlight | Product cards |
 |---|---|---|
